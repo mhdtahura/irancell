@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"/>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>IRANCELL</title>
+  </head>
+
+  <body>
+<div class="position-sticky top-0 w-100" style="z-index: 1030;">
+  
+  <header class="bg-dark py-2 d-flex align-items-center">
+    <div class="container d-flex justify-content-between">
+      <div>
+        <a href="#" class="text-dark border rounded-1 bg-warning px-2 py-1">مشترکان شخصی</a>
+        <a href="#" class="text-white m-3">مشترکان سازمانی</a>
+      </div>
+      <div>
+        <a href="#" class="text-white ms-3">اخبار</a>
+        <a href="#" class="text-white ms-3">بازارگاه ایرانسل</a>
+        <a href="#" class="text-white">ترا برد به ایرانسل</a>
+      </div>
+    </div>
+  </header>
+
+
+<!-- ✅ Nav -->
+<nav class="navbar navbar-expand-lg bg-warning py-2 rounded-2">
+  <div class="container-fluid">
+    <!-- لوگو -->
+    <a class="navbar-brand" href="#">
+      <img src="./image/mtni-black-fa.png" style="height: 50px" />
+    </a>
+
+    <!-- دکمه همبرگر -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- منوها -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <div class="d-flex justify-content-between align-items-center w-100">
+        
+        <!-- بخش چپ -->
+        <div class="d-flex align-items-center gap-2 order-lg-1">
+          <a href="#" class="text-dark me-3">EN</a>
+          <a href="#" class="text-dark me-3"><i class="bi bi-person fs-4"></i></a>
+          <a href="#" class="text-dark me-3"><i class="bi bi-cart fs-4"></i></a>
+          <form class="d-flex position-relative ">
+            <input class="form-control rounded-pill border-dark bg-warning pe-5" type="search" placeholder="جستجو کنید..." style="min-width: 200px;">
+            <span class="position-absolute top-50 start-0 translate-middle-y ps-3">
+              <i class="bi bi-search"></i>
+            </span>
+          </form>
+        </div>
+
+        <div class="d-flex justify-content-start align-items-center me-5 gap-5 order-lg-0">
+          <!-- 🧩 محصولات -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a class="nav-link fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">محصولات</a>
+            <div class="mega-menu dropdown-menu  p-4 m-0 border-0 shadow-lg">
+              <div class="row g-0">
+                <div class="col-12">
+                  <div class="d-flex justify-content-end align-items-start py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1">فیبر نوری</a>
+                    <img src="./image/سبد1.png" class="rounded-2 ms-3" alt="فیبر نوری">
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">سیم‌کارت</a>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">مودم</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 🧩 خدمات -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a class="nav-link fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">خدمات</a>
+            <div class="mega-menu dropdown-menu p-4 m-0 border-0 shadow-lg">
+              <div class="row g-0">
+                <div class="col-12">
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">فیبر نوری</a>
+                    <img src="./image/مودم1.webp" class="rounded-2 ms-3" alt="فیبر نوری">
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">سیم‌کارت</a>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">مودم</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 🧩 پشتیبانی -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a class="nav-link fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">پشتیبانی</a>
+            <div class="mega-menu dropdown-menu p-4 m-0 border-0 shadow-lg">
+              <div class="row g-0">
+                <div class="col-12">
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item  py-2 px-0 m-0 flex-grow-1 text-end">فیبر نوری</a>
+                    <img src="./image/پشتیبانی1.png" class="rounded-2 ms-3" alt="فیبر نوری">
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">سیم‌کارت</a>
+                  </div>
+
+                  <div class="d-flex justify-content-between align-items-center py-2 px-1">
+                    <a href="#" class="dropdown-item fs-5 py-2 m-0 flex-grow-1 text-end">مودم</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 🧩 فیبرنوری -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a class="nav-link fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">فیبرنوری</a>
+          </li>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+
+<div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+  <div class="carousel-inner">
+
+    <!-- اسلاید ۱ (فقط این یکی کلاس active دارد) -->
+    <div class="carousel-item active position-relative">
+      <img src="./image/1.webp" class="d-block w-100" alt="..." />
+      <div class="carousel-caption text-end" style="top: 20%; right: 5%; left: auto; text-align: right;">
+        <h1 class="animate-h2 text-dark">ماموریتی برای شانس خور</h1>
+        <h3 class="animate-h1 text-dark">جایزه 2 میلیارد تومنی در قلب ایرانسل من</h3>
+        <a href="#" class="btn btn-warning rounded-4 mt-3" style="width: 200px;">بیشتر بدانید</a>
+      </div>
+    </div>
+
+    <!-- اسلاید ۲ -->
+    <div class="carousel-item position-relative">
+      <img src="./image/2.webp" class="d-block w-100" alt="..." />
+      <div class="carousel-caption text-end" style="top: 20%; right: 5%; left: auto; text-align: right;">
+        <h1 class="animate-h2 text-dark">ماراتن پر هیجان لنز با جوایز ارزنده</h1>
+        <a href="#" class="btn btn-warning rounded-4 mt-3" style="width: 200px;">بیشتر بدانید</a>
+      </div>
+    </div>
+
+    <!-- اسلاید ۳ -->
+    <div class="carousel-item position-relative">
+      <img src="./image/3.webp" class="d-block w-100" alt="..." />
+      <div class="carousel-caption text-end" style="top: 20%; right: 5%; left: auto; text-align: right;">
+        <h1 class="animate-h2 text-white">ماموریتی برای شانس خور</h1>
+        <h3 class="animate-h1 text-white">جایزه 2 میلیارد تومنی در قلب ایرانسل من</h3>
+        <a href="#" class="btn btn-warning rounded-4 mt-3" style="width: 200px;">بیشتر بدانید</a>
+      </div>
+    </div>
+
+    <!-- اسلاید ۴ -->
+    <div class="carousel-item position-relative">
+      <img src="./image/4.webp" class="d-block w-100" alt="..." />
+      <div class="carousel-caption text-end" style="top: 20%; right: 5%; left: auto; text-align: right;">
+        <h1 class="animate-h2 text-white">ماموریتی برای شانس خور</h1>
+        <h3 class="animate-h1 text-white">جایزه 2 میلیارد تومنی در قلب ایرانسل من</h3>
+        <a href="#" class="btn btn-warning rounded-4 mt-3" style="width: 200px;">بیشتر بدانید</a>
+      </div>
+    </div>
+
+    <!-- اسلاید ۵ -->
+    <div class="carousel-item position-relative">
+      <img src="./image/5.webp" class="d-block w-100" alt="..." />
+      <div class="carousel-caption text-end" style="top: 20%; right: 5%; left: auto; text-align: right;">
+        <h1 class="animate-h2 text-white">ماموریتی برای شانس خور</h1>
+        <h3 class="animate-h1 text-white">جایزه 2 میلیارد تومنی در قلب ایرانسل من</h3>
+        <a href="#" class="btn btn-warning rounded-4 mt-3" style="width: 200px;">بیشتر بدانید</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ✅ دکمه‌های کنترل به اینجا منتقل شدند -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="bg-white rounded-top-4 d-flex justify-content-center align-items-center position-relative py-5
+     dir="rtl"
+     style="margin-top:-38px; z-index:2;">
+  <!-- <<<< py-3 برای افزایش ارتفاع >>>> -->
+
+  <div class="align-self-stretch mx-3 opacity-25"></div>
+  <a href="#" class="d-flex flex-column align-items-center text-center fw-bold text-decoration-none text-dark px-4">
+    <!-- <<<< px-4 برای افزایش فاصله >>>> -->
+    <img src="./image/ایرانسل من (2).png" alt="۱" class="rounded-0 mb-2" style="width:70px; height:45px; object-fit:cover;">
+    <!-- <<<< اندازه عکس بزرگ‌تر شد >>>> -->
+    <span class="fs-5">ایرانسل من ></span>
+    <!-- <<<< اندازه متن بزرگ‌تر شد >>>> -->
+  </a>
+
+  <div class="vr align-self-stretch mx-3 opacity-25"></div>
+
+  <a href="#" class="d-flex flex-column align-items-center text-center fw-bold text-decoration-none text-dark px-4">
+    <img src="./image/فیبرنوری.png" alt="۲" class="rounded-0 mb-2" style="width:70px; height:45px; object-fit:cover;">
+    <span class="fs-5">سرویس فیبر نوری ></span>
+  </a>
+
+  <div class="vr align-self-stretch mx-3 opacity-25"></div>
+
+  <a href="#" class="d-flex flex-column align-items-center text-center fw-bold text-decoration-none text-dark px-4">
+    <img src="./image/خرید سیمکارت.png" alt="۳" class="rounded-0 mb-2" style="width:70px; height:45px; object-fit:cover;">
+    <span class="fs-5">خرید سیمکارت ></span>
+  </a>
+
+  <div class="vr align-self-stretch mx-3 opacity-25"></div>
+
+  <a href="#" class="d-flex flex-column align-items-center text-center fw-bold text-decoration-none text-dark px-4">
+    <img src="./image/بسته های اینترنت.png" alt="۴" class="rounded-0 mb-2" style="width:70px; height:45px; object-fit:cover;">
+    <span class="fs-5">بسته های اینترنت ></span>
+  </a>
+
+  <div class="vr align-self-stretch mx-3 opacity-25"></div>
+
+  <a href="#" class="d-flex flex-column align-items-center text-center fw-bold text-decoration-none text-dark px-4">
+    <img src="./image/تماس با ما.png" alt="۵" class="rounded-0 mb-2" style="width:70px; height:45px; object-fit:cover;">
+    <span class="fs-5">ارتباط با ما ></span>
+  </a>
+
+</div>
+
+
+<!-- === شروع بخش اول (اسلایدر کارت‌ها در پس‌زمینه تیره) === -->
+<div class="bg-dark w-100 py-5 position-relative" style="border-radius:25px; margin-top:30px; border:1px solid #ddd;">
+  <div id="cardsCarousel" class="carousel slide" data-bs-ride="false">
+    <!-- نقاط اندیکاتور -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#cardsCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+
+
+
+
+    
+    <!-- کارت‌ها -->
+    <div class="carousel-inner">
+      <!-- اسلاید ۱ -->
+      <div class="carousel-item active">
+        <div class="row justify-content-center text-center">
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f1.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>حراج شماره رند</h4><P>903-4444444<br>939-4444444<br>933-4444444</P><a href="#">خرید</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f2.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>سرویس پرداخت اعتباری</h4><p>بدون پرداخت مبلغ،<br>مخحصولات و خدمات <br>ایرانسل را خریداری کنید</p><a href="#">اطلاعات بیشتر</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f3.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>گوشی موبایل</h4><p>خرید گوشی موبایل و<br> لوازم جانبی آن از<br> فروشگاه معتبر و مورد<br> .تایید ایرانسل<div class=""></div></p><a href="#">خرید</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۲ -->
+      <div class="carousel-item">
+        <div class="row justify-content-center text-center">
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f4.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>بسته ویژه مکالمه</h4><p>با خرید بسته های<br> مکالمه، نگران هزینه<br> تماس خود نباشید.</p><a href="#">اطلاعات بیشتر</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f5.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>بسته اینترنت<br>اختصاصی</h4><p>بسته های اینترنتی که<br> مخصوص شماست در<br> دسترس شما خواهد بود.</p><a href="#">خرید</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f6.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>سرویس رومینگ</h4><p>با استفاده از خدمات<BR> رومیگ می توانید<BR> خارج از ایران هم به <BR>اینترنت دسترسی<BR> داشته باشید.</p><a href="#">اطلاعات بیشتر</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۳ -->
+      <div class="carousel-item">
+        <div class="row justify-content-center text-center">
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f7.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>خرید شارژ</h4><P>با تنها چند کلیک سیم<BR>کارت خود را به مقدار <BR> لازم شارژ کنید.</P><a href="#">خرید</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f8.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>پرداخت قبض <BR>سیم کارت</h5><P>به راحتی و در هر زمان<BR>قبض سیم کارت خود <BR> یا دیگران را پرداخت کنید.</P><a href="#">اطلاعات بیشتر</a></div>
+            </div>
+          </div>
+          <div class="col-md-3 py-7">
+            <div class="px-2 h-100 card">
+              <img src="./image/f9.png" class="card-img-top mx-auto d-block rounded-circle bg-black p-2" style="width:80px; height:80px; object-fit:cover;">
+              <div class="card-body"><h4>پیام گیر صوتی</h4><P>حتی در زمانی که <BR> پاسخگو نیستید، پیام<BR>دیگران را دریافت کنید.</P><a href="#">خرید</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!-- /.carousel-inner -->
+  </div>
+  <!-- دکمه‌های کنترل -->
+<button class="carousel-control-prev" type="button" data-bs-target="#cardsCarousel" data-bs-slide="prev">
+  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#cardsCarousel" data-bs-slide="next">
+  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+</button>
+</div>
+<!-- === پایان بخش اول === -->
+
+
+
+
+<div class="carousel-peek-container">
+  <!-- Carousel بوت‌استرپ -->
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+    <div class="carousel-inner">
+
+
+      <div class="d-flex justify-content-start px-5 py-4">
+      <h2>اخبار ایرانسل</h2>
+      </div>
+      <!-- هر اسلاید شامل ۳ کارت است تا حلقه بی‌نهایت شبیه‌سازی شود -->
+      <div class="carousel-item active">
+        <div class="row">
+          <div class="col-md-4"><div class="card"><img src="./image/فاز1 فواد.webp" alt="4"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فاز نخست فواد 128 افتتاح شد</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/تهدید قطعی.png" alt="1"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">تهدید قطعی اینترنت برداشت نادرستی<br>است و موضوعیت ندارد</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/مدیرعامل ایرانسل.png" alt="2"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">مدیرعامل ایرانسل: توسعه پایدار بدون اصلاح<br>تعرفه ممکن نیست</div></div></div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><div class="card"><img src="./image/فواد 128.png" alt="1"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فواد 128 به البرز رسید</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/فاز1 فواد.webp" alt="2"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فاز نخست فواد 128 افتتاح شد</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/تهدید قطعی.png" alt="3"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">تهدید قطعی اینترنت برداشت نادرستی</div></div></div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><div class="card"><img src="./image/تهدید قطعی.png" alt="3"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">مدیرعامل ایرانسل: توسعه پایدار بدون اصلاح</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/مدیرعامل ایرانسل.png" alt="2"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فواد 128 به البرز رسید</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/فواد 128.png" alt="3"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فاز نخست فواد 128 افتتاح شد</div></div></div>
+        </div>
+      </div>
+
+       <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4"><div class="card"><img src="./image/مدیرعامل ایرانسل.png" alt="3"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">تهدید قطعی اینترنت برداشت نادرستی</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/فواد 128.png" alt="2"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">مدیرعامل ایرانسل: توسعه پایدار بدون اصلاح</div></div></div>
+          <div class="col-md-4"><div class="card"><img src="./image/فاز1 فواد.webp" alt="3"><div class="arrow-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div><div class="caption">فاز نخست فواد 128 افتتاح شد</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script>
+  // جاوااسکریپت برای معکوس کردن جهت حرکت به چپ به راست
+  const myCarousel = document.getElementById('myCarousel');
+  const carousel = new bootstrap.Carousel(myCarousel, {
+      wrap: true // برای حرکت چرخشی و بی‌نهایت
+  });
+  
+  // متوقف کردن حرکت خودکار پیش‌فرض
+  carousel.pause();
+
+  // ایجاد حرکت از چپ به راست
+  setInterval(() => {
+    carousel.prev(); // prev() باعث حرکت از چپ به راست می‌شود
+  }, 2000); // 1 ثانیه مکث + 1 ثانیه حرکت
+</script>
+<!-- === پایان بخش اسلایدر === -->
+
+
+
+
+<div class="d-flex justify-content-center align-items-center py-5">
+  <a href="#" class="btn btn-light rounded-pill px-3">مشاهده بیشتر</a>
+</div>
+
+<!-- دیو مستقل -->
+<div class="d-flex justify-content-center align-items-center position-relative border rounded-3 p-4 my-4">
+ 
+  <h2 class="text-black text-nowrap">ایرانسل من</h2>
+
+  <!-- عکس بزرگ در مرکز -->
+  <a href="#">
+    <img src="./image/My-Irancell-App.png" alt="عکس بزرگ" class="img-fluid rounded">
+  </a>
+
+  <!-- عکس کوچک در سمت راست -->
+ <a href="#" class="position-absolute bottom-0 end-0 ">
+  <img src="/image/ایرانسل من.png" alt="عکس کوچک" class="img-fluid rounded" style="width: 400px; height: 200px;">
+</a>
+
+</div>
+
+
+
+
+
+<!-- دیو اصلی با پس‌زمینه سیاه -->
+<div class="bg-dark text-white p-4 my-4">
+  <div class="container-fluid">
+    <!-- هدر بخش (با موقعیت جابجا شده) -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 href="#" class="text-white fw-bold me-3">فروشگاه ایرانسل</h4>
+    <a class="fw-bold px-5 rounded-pill custom-hover-effect">مشاهده فروشگاه</a>
+    </div>
+
+
+    <div class="row align-items-stretch">
+      <!-- بخش راست: متن‌ها -->
+      <div class="col-lg-3">
+        <div class="d-flex flex-column gap-3 h-100">
+          <a href="#" class="d-flex align-items-center yellow-line text-white text-decoration-none flex-grow-1">
+            <div>
+              <h4 class="mb-0">سیم کارت ها</h4>
+              <p class="mb-0">سیم کارت های گوناگون با مزایای<br>منحصر به فرد!</p>
+            </div>
+          </a>
+          <a href="#" class="d-flex align-items-center yellow-line text-white text-decoration-none flex-grow-1"><p class="mb-0">بسته های اینترنت</p></a>
+          <a href="#" class="d-flex align-items-center yellow-line text-white text-decoration-none flex-grow-1"><p class="mb-0">گوشی تلفن همراه</p></a>
+          <a href="#" class="d-flex align-items-center yellow-line text-white text-decoration-none flex-grow-1"><p class="mb-0">مودم و لوازم دیجیتال</p></a>
+        </div>
+      </div>
+
+      <!-- <<<< بخش چپ: ۴ کارت کنار هم >>>> -->
+      <div class="col-lg-9">
+        <div class="row g-3 h-100">
+
+          <!-- کارت ۱ -->
+          <div class="col-md-3">
+            <div class="card bg-dark text-white border-warning rounded-3 h-100">
+              <div class="card-body text-center d-flex flex-column">
+                <div class="d-flex align-items-center justify-content-center mb-2">
+                  <img src="./image/سیمکارت زرد.png" class="rounded-circle me-3" alt="سیم‌کارت">
+                  <h5 class="text-warning m-0">سیم کارت<br>اعتباری</h5>
+                </div>
+                <div class="hryellow-line-short"></div>
+                <div class="text-end px-2 flex-grow-1">
+                  <p class="fw-bold">چرا سیم کارت اعتباری؟</p>
+                  <ul class="list-unstyled">
+                    <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white">12 گیگا بایت اینترنت هدیه</i></li>
+                    <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white">2000 ذقیقه مکالمه با خطوط<br>داخلی</i></li>
+                    <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white">2000 پیامک به تمام خطوط<br></i></li>
+                  </ul>
+                </div>
+                <a href="#" class="bg-warning text-dark rounded-pill px-4 mt-auto">خرید</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- کارت ۲ -->
+          <div class="col-md-3">
+            <div class="card bg-dark text-white border-warning rounded-3 h-100">
+                <div class="card-body text-center d-flex flex-column">
+                  <div class="d-flex align-items-center justify-content-center mb-2">
+                    <img src="./image/سیمکارت زرد.png" class="rounded-circle me-3" alt="سیم‌کارت">
+                    <h5 class="text-warning m-0">سیم کارت<br>دائمی</h5>
+                  </div>
+                  <div class="yellow-line-short"></div>
+                  <div class="text-end px-2 flex-grow-1">
+                      <p class="fw-bold">چرا سیمکارت دائمی؟</p>
+                      <ul class="list-unstyled">
+                        <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white"></i>256 گیگا بایت اینترنت هدیه</li>
+                        <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white"></i>2610 دقیقه مکالمه با خطوط<br>داخلی</li>
+                        <li class="d-flex align-items-center"><i class="bi bi-check-square-fill text-white"></i>450 پیامک به تمام خطوط<br>داخلی</li>
+                      </ul>
+                  </div>
+                  <a href="#" class="bg-warning text-dark rounded-pill px-4 mt-auto">خرید</a>
+                </div>
+            </div>
+          </div>
+
+          <!-- کارت ۳ -->
+          <div class="col-md-3">
+            <div class="card bg-dark text-white border-warning rounded-3 h-100">
+                <div class="card-body text-center d-flex flex-column">
+                  <div class="d-flex align-items-center justify-content-center mb-2">
+                    <img src="./image/سیمکارت زرد.png" class="rounded-circle me-3" alt="سیم‌کارت">
+                    <h5 class="text-warning m-0">سیم کارت 0900</h5>
+                  </div>
+                  <div class="yellow-line-short"></div>
+                  <div class="text-end px-2 flex-grow-1">
+                      <p class="fw-bold">چرا سیمکارت 0900؟</p>
+                      <ul class="list-unstyled">
+                        <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white me-2"></i>600 گیگابایت اینترنت یکساله</li>
+                        <li class="d-flex align-items-center mb-1"><i class="bi bi-check-square-fill text-white me-2"></i>10800 دقیقه مکالمه با خطوط<br>داخلی</li>
+                        <li class="d-flex align-items-center"><i class="bi bi-check-square-fill text-white me-2"></i>10800 پیامک به خطوط داخلی</li>
+                      </ul>
+                  </div>
+                  <a href="#" class="bg-warning text-dark rounded-pill px-4 mt-auto">خرید</a>
+                </div>
+            </div>
+          </div>
+
+          <!-- کارت ۴ -->
+          <div class="col-md-3">
+            <div class="card bg-dark text-white border-warning rounded-3 h-100">
+                <div class="card-body text-center d-flex flex-column">
+                  <div class="d-flex align-items-center justify-content-center mb-2">
+                  </div>
+                  <div class="yellow-line-short"></div>
+                  <div class="text-end px-2 flex-grow-1">
+                      <ul class="list-unstyled">
+                      </ul>
+                  </div>
+                  <a href="#" class="btn btn-yellow rounded-pill px-4 mt-auto">خرید</a>
+                </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="bg-white p-4 my-5 rounded-3 shadow-sm">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- کارت ۱ -->
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/اپلیکیشن.png" class="rounded-pill me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">اپلیکیشن ایرانس من</h5>
+                <p>مدیریت جامع خدمات سیم کارت و حساب</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- کارت ۲ -->
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/سامانه دانا پلاس.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">سامانه دانا پلاس</h5>
+                <p>تجربه نوین تبادل آنلاین دانش</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/لنز.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">لنز ایرانسل</h5>
+                <p>دیدنی ترین برنامه های پخش زنده از دریچه لنز</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/سامانه پیشواز.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">سامانه پیشواز</h5>
+                <p>لحظات شاد هنگام انتظار</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/سامانه دانا.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">سامانه دانا</h5>
+                <p>یک تجربه متفاوت در اموزش آنلاین</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/جیب جت.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">کیف پول دیجیتال جیب جت</h5>
+                <p>مدیریت جامع خدمات سیم کارت و حساب</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#" class="card-link text-decoration-none">
+          <div class="custom-card">
+            <div class="d-flex align-items-center">
+              <!-- عکس -->
+              <img src="./image/جریان پویا.png" class="rounded-circle me-3" alt="عکس">
+              <!-- متن -->
+              <div class="flex-grow-1">
+                <h5 class="mb-1 text-dark">جریان پویای یادگیری</h5>
+                <p>یادگیری در دنیای دیجیتال</p>
+              </div>
+            </div>
+            <!-- <<<< فلش اضافه شد >>>> -->
+            <div class="card-arrow">
+              <i class="bi bi-arrow-left"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+      </div>
+  </div>
+  </div>
+
+  
+
+
+
+
+
+
+<div class="newsletter-section p-4 my-2 rounded-3 w-100">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- سمت راست: تگ متنی -->
+      <div class="col-md-6 text-md-end text-center mb-3 mb-md-0">
+        <h2 class="fw-bold">بلاگ ایرانسل</h2>
+      </div>
+
+      <!-- سمت چپ: فرم ایمیل -->
+      <div class="col-md-6">
+        <div class="text-end mb-2">
+          <label for="newsletterEmail" class="form-label fw-bold">عضویت در خبرنامه</label>
+        </div>
+        <form>
+          <div class="input-group">
+            <!-- <<<< آیکون آمد اول (سمت راست در RTL) >>>> -->
+            <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+            
+            <input type="email" class="form-control form-control-custom ms-1 py-2 text-start" id="newsletterEmail" placeholder="Email">
+            
+            <!-- <<<< دکمه کپسولی با bg-warning >>>> -->
+            <button class="btn btn-warning rounded-pill ms-5" type="submit">ثبت ایمیل</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container my-5">
+  <div id="autoItemCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- اسلاید ۱ -->
+      <div class="carousel-item active d-flex justify-content-center align-items-center">
+        <div class="card">
+          <img src="./image/پیشنهادی ایرانسل من.png" class="card-img-top">
+          <div class="card-body">
+            <p class="">11 مرداد1404-12:40:56</p>
+            <h4 class="fw-bold">تجربه ای کاملا<br> اختصاصی در بخش...</h4><br>
+            <h6 class="lh-lg">تصور کنید وقتی وارد <br>اپلیکیشن ایرانسل من<br> می شوید، به جای لیستی از ...</h6>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۲ -->
+      <div class="carousel-item d-flex justify-content-center align-items-center">
+        <div class="card">
+          <img src="./image/روش تغییر آهنگ پیشواز.png" class="card-img-top">
+          <div class="card-body">
+            <p class="">11 مرداد1404-12:40:56</p>
+            <h4 class="fw-bold">روش تغییر یا حذف<br> آهنگ پیشواز ایرانسل</h4><br>
+            <h6 class="lh-lg">احتمالا برای شما هم پیش<br> آمده که بعد از مدتی از آهنگ<br>پیشواز آهنگ خودتان...</h6>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۳ -->
+      <div class="carousel-item d-flex justify-content-center align-items-center">
+        <div class="card">
+          <img src="./image/snap pay.png" class="card-img-top">
+          <div class="card-body">
+            <p class="">11 مرداد1404-12:40:56</p>
+            <h4 class="fw-bold">خرید سیمکارت<br>ایرانسل به صورت...</h4><br>
+            <h6 class="lh-lg">در دنیای امروز که سرعت<br>تغییرات و نیازها هر روز<br>ببشتر می شود، خرید...</h6>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۴ -->
+      <div class="carousel-item d-flex justify-content-center align-items-center">
+        <div class="card">
+          <img src="./image/دوربین.png" class="card-img-top">
+          <div class="card-body">
+            <p class="">11 مرداد1404-12:40:56</p>
+            <h4 class="fw-bold">خرید انواع دوربین<br>مداربسته از فروشگا...</h4><br>
+            <h6 class="lh-lg">در دنیای امروز، امنیت دیگر<br>یک انتخاب نیست،بلکه یک<br>ضرورت است. چه بخواهید...</h6>
+          </div>
+        </div>
+      </div>
+      <!-- اسلاید ۵ -->
+      <div class="carousel-item d-flex justify-content-center align-items-center">
+        <div class="card">
+          <img src="./image/سیمکارت.png" class="card-img-top">
+          <div class="card-body">
+            <p class="">11 مرداد1404-12:40:56</p>
+            <h4 class="fw-bold">انحضار وراثت<br>سیم کارت متوفی ا...</h4><br>
+            <h6 class="lh-lg">در دنیای امروز،  سیم کارت<br>فقط یک ابزار ارتباطی نیست؛بلکه درگاه دسترسی به...</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- دکمه‌های کنترل -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#autoItemCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#autoItemCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</div>
+  
+
+
+
+
+
+
+
+
+<!-- === شروع فوتر === -->
+
+<footer class="bg-dark text-white pt-3 pb-4 rounded-5 w-100">
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- ستون ۱ -->
+      <div class="col-md-2">
+        <h5>خرید محصولات</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید سیمکارت</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید مودم</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید گوشی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید شارژ</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید بسته اینترنت</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۲ -->
+      <div class="col-md-2">
+        <h5>سرویس فیبر نوری</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">معرفی فیبر نوری</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">ثبت نام اولیه</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید بسته فیبر نوری/a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">خرید مودم فیبر نوری</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">پوشش شبکه فیبر نوری</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۳ -->
+      <div class="col-md-2">
+        <h5>جشنواره</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">جشنواره های ایرانسلی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">فهرست برندگان</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">یکسال مهمان ما باشید/a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">هدایا و مزایای سیم کارت دایمی</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۴ -->
+      <div class="col-md-2">
+        <h5>اطلاع رسانی</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">وبلاگ</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">اخبار</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">اعلان های شبکه</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">نظرسنجی سازمان تنظیم مقررات</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">شرایط و ضوابط</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">قوانین خدمات پیامک انبوه</a></li>
+
+        </ul>
+      </div>
+
+      <!-- ستون ۵ -->
+      <div class="col-md-2">
+        <h5>همکاری با ما</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">استخدام و کارآموزی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">همکاری با ایرانسل من</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">برنامه های دانشجویی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">حمایت های مالی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">مناقصه و اطلاعیه ها</a></li>
+        </ul>
+      </div>
+
+      <!-- ستون ۶ -->
+      <div class="col-md-2">
+        <h5>درباره ایرانسل</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white-50 text-decoration-none">معرفی ایرانسل </a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">استراتژی ایرانسل</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">پایداری و سرمایه گذاری اجتماعی</a></li>
+          <li><a href="#" class="text-white-50 text-decoration-none">لوگوهای ایرانسل</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- === شروع فوتر === -->
+
+
+
+
+
+<div class="bg-dark text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+
+      <!-- بخش راست: سه ستون متنی -->
+      <div class="col-lg-7">
+        <div class="row">
+          <!-- ستون ۱ -->
+          <div class="col-md-4">
+            <h5>خدمات تلفن و اینترنت همراه</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white-50 text-decoration-none">700 از خطوط ایرانسل</a></li>
+              <li><a href="#" class="text-white-50 text-decoration-none">09377000000 از سایر خطوط</a></li>
+            </ul>
+          </div>
+          <!-- ستون ۲ -->
+          <div class="col-md-4">
+            <h5>خدمات اینترنت ثابت</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white-50 text-decoration-none">707 از خطوط ایرانسل</a></li>
+              <li><a href="#" class="text-white-50 text-decoration-none">09377070000 از سایر خطوط</a></li>
+            </ul>
+          </div>
+          <!-- ستون ۳ -->
+          <div class="col-md-4">
+            <h5>خدمات اینترنت فیبر نوری</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white-50 text-decoration-none">789 از خطوط ایرانسل</a></li>
+              <li><a href="#" class="text-white-50 text-decoration-none">09377890000 از سایر خطوط</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- بخش چپ: فرم خبرنامه -->
+      <div class="col-lg-5 mt-4 mt-lg-0">
+        <h5 class="fw-bold">خبرنامه</h5>
+        <form>
+          <div class="mb-2">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <button type="submit" class="text-dark text-bg-warning rounded-pill">ثبت ایمیل</button>
+        </form>
+      </div>
+        <!-- === شروع فوتر === -->
+
+    <!-- <<<< خط افقی کمرنگ >>>> -->
+    <hr class="my-4 opacity-25">
+
+
+
+    <!-- === شروع فوتر پایانی === -->
+
+<div class="bg-dark text-white py-3">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- بخش راست: لوگوها و متن -->
+      <div class="col-md-6">
+        <div class="d-flex align-items-center">
+          <!-- لوگوها -->
+          <div class="d-flex gap-2">
+            <a href="#" class="d-inline-block bg-warning rounded-circle p-2">
+              <i class="bi bi-robot text-dark"></i> <!-- آیکون نمونه برای روبیکا -->
+            </a>
+            <a href="#" class="d-inline-block bg-warning rounded-circle p-2">
+              <i class="bi bi-camera-reels-fill text-dark"></i> <!-- آیکون نمونه برای آپارات -->
+            </a>
+            <a href="#" class="d-inline-block bg-warning rounded-circle p-2">
+              <i class="bi bi-vector-pen text-dark"></i> <!-- آیکون نمونه برای ویراستی -->
+            </a>
+            <a href="#" class="d-inline-block bg-warning rounded-circle p-2">
+              <i class="bi bi-linkedin text-dark"></i> <!-- آیکون نمونه برای لینکدین -->
+            </a>
+          </div>
+        </div>
+        <div class="">
+          <br><p class="mb-0 me-3">ایرانسل؛ اولین و بزرگترین اپراتور دیجیتال ایران</p>
+        </div>
+      </div>
+
+      <!-- بخش چپ: دو عکس لینک‌شده -->
+  <div class="d-flex justify-content-end align-items-center gap-2">
+  <!-- <<<< justify-content-end برای انتقال به چپ >>>> -->
+  
+  <a href="#">
+    <img src="./image/195.webp" class="bg-white" style="width: 80px; height: auto;">
+    <!-- <<<< اندازه کوچک‌تر شد >>>> -->
+  </a>
+  <a href="#">
+    <img src="./image/enamad.png" class="bg-white wrounded-2" style="width: 80px; height: auto;">
+    <!-- <<<< اندازه کوچک‌تر شد >>>> -->
+  </a>
+</div>
+
+    </div>
+  </div>
+</div>
+<!-- === پایان فوتر پایانی === -->
+
+   
+
+  </div>
+</footer>
+
+
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
